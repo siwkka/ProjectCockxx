@@ -1,204 +1,515 @@
 <!DOCTYPE html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portflio</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <header>
-      <nav>
-        <a class="menu-item" href="#main">Главная</a>
-        <a class="menu-item" href="#about">Обо мне</a>
-        <a class="menu-item" href="#achivments">Достижения</a>
-        <a class="menu-item" href="#contact">Контакты</a>
-      </nav>
-      <div class="mobile-block">
-        <h1>Сайт Родион</h1>
-        <img
-          class="menu-icon"
-          src="images/menu.svg"
-          alt="Menu Icon"
-          onclick="openSideBar()"
-        />
-      </div>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>McLaren F1 2025 — Технические характеристики</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏎️</text></svg>">
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="header">
+        <nav class="container nav-container">
+            <div class="logo">
+                <div class="logo-icon">MCL</div>
+                <span class="logo-title">McLaren F1</span>
+            </div>
+            
+            <div class="desktop-menu">
+                <a href="#main" class="nav-link">Главная</a>
+                <a href="#car" class="nav-link">Автомобиль</a>
+                <a href="#specs" class="nav-link">Характеристики</a>
+                <a href="#tech" class="nav-link">Технологии</a>
+                <a href="#contact" class="nav-link">Контакты</a>
+            </div>
+            
+            <button class="burger-btn" id="burgerBtn" aria-label="Меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+        
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#main" class="mobile-link" onclick="closeMenu()">Главная</a>
+            <a href="#car" class="mobile-link" onclick="closeMenu()">Автомобиль</a>
+            <a href="#specs" class="mobile-link" onclick="closeMenu()">Характеристики</a>
+            <a href="#tech" class="mobile-link" onclick="closeMenu()">Технологии</a>
+            <a href="#contact" class="mobile-link" onclick="closeMenu()">Контакты</a>
+        </div>
     </header>
 
-    <main>
-      <div id="side-bar">
-        <img
-          class="menu-close"
-          src="images/close.svg"
-          alt="Menu Close"
-          onclick="closeSideBar()"
-        />
-        <div class="menu-items">
-          <a class="menu-item" href="#main">Главная</a>
-          <a class="menu-item" href="#about">Обо мне</a>
-          <a class="menu-item" href="#achivments">Достижения</a>
-          <a class="menu-item" href="#contact">Контакты</a>
-        </div>
-      </div>
-
-      <section id="main">
-        <div class="main-text">
-          <h1 class="header">Портфолио Родиона</h1>
-          <p class="text">
-            Привет! Я Родион — веб-разработчик с 4-летним опытом создания
-            современных и функциональных веб-решений. Специализируюсь на
-            разработке фронтенда и бэкенда, создаю пользовательские интерфейсы,
-            которые не только красивы, но и удобны в использовании. Постоянно
-            изучаю новые технологии и стремлюсь к профессиональному росту.
-          </p>
-          <div class="skills-tags">
-            <span class="tag">HTML/CSS</span>
-            <span class="tag">JavaScript</span>
-            <span class="tag">React</span>
-            <span class="tag">Node.js</span>
-          </div>
-        </div>
-        <img
-          class="avatar"
-          src="https://avatars.mds.yandex.net/i?id=10b84569b8e20a242ecb1c6d96cf17c57491a326-2994189-images-thumbs&n=13"
-          alt="Фото Родиона"
-        />
-      </section>
-
-      <section id="about" style="position: relative">
-        <div class="about-content">
-          <h1>Обо мне</h1>
-          <div class="about-wrapper">
-            <img
-              class="avatar about-avatar"
-              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop"
-              alt="Фото Родиона"
-            />
-            <div class="about-text">
-              <p class="about-paragraph">
-                Меня зовут Родион, и я профессиональный веб-разработчик. За годы
-                работы я создал множество успешных проектов — от простых
-                лендингов до сложных веб-приложений.
-              </p>
-              <p class="about-paragraph">
-                Моя специализация включает создание адаптивных интерфейсов,
-                работу с современными фреймворками и библиотеками, а также
-                оптимизацию производительности веб-приложений. Я ценю чистый
-                код, слежу за актуальными трендами в разработке и всегда открыт
-                к новым вызовам.
-              </p>
-              <p class="about-paragraph">
-                В свободное время я изучаю новые технологии, участвую в
-                IT-сообществах и помогаю другим разработчикам расти
-                профессионально.
-              </p>
+    <!-- Главный экран с машиной -->
+    <section id="main" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">McLaren <span class="hero-highlight">F1 2025</span></h1>
+                <p class="hero-subtitle">Самый технологичный болид Формулы 1</p>
+                <p class="hero-description">
+                    McLaren MCL39 — новое воплощение скорости и инноваций. 
+                    Полностью переработанная аэродинамика, гибридная силовая установка 
+                    нового поколения и революционные материалы.
+                </p>
+                <button class="hero-btn" onclick="scrollToSection('specs')">Технические характеристики</button>
             </div>
-          </div>
+            
+            <div class="hero-car">
+                <div class="car-container">
+                    <!-- Здесь будет изображение машины -->
+                    <div class="car-image" id="carImage">
+                        <div class="car-overlay">
+                            <div class="car-model">MCL39</div>
+                            <div class="car-year">2025</div>
+                        </div>
+                    </div>
+                    <div class="car-stats">
+                        <div class="car-stat">
+                            <div class="stat-value">386</div>
+                            <div class="stat-label">км/ч макс. скорость</div>
+                        </div>
+                        <div class="car-stat">
+                            <div class="stat-value">1.8</div>
+                            <div class="stat-label">сек 0-100 км/ч</div>
+                        </div>
+                        <div class="car-stat">
+                            <div class="stat-value">1000+</div>
+                            <div class="stat-label">лошадиных сил</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-      </section>
+    </section>
 
-      <section id="achivments">
-        <h1>Мои достижения</h1>
-        <div class="achivments-container">
-          <div class="achivment-card">
-            <div class="achivment-icon">🎓</div>
-            <h3>Образование</h3>
-            <p>
-              Успешно закончил школу с отличными результатами. Поступил и
-              обучаюсь в НИТУ МИСИС по направлению, связанному с информационными
-              технологиями.
-            </p>
-          </div>
-          <div class="achivment-card">
-            <div class="achivment-icon">💼</div>
-            <h3>Профессиональная деятельность</h3>
-            <p>
-              Работаю веб-разработчиком в динамичной IT-компании. Реализовал
-              более 20 проектов различной сложности для клиентов из разных сфер
-              бизнеса.
-            </p>
-          </div>
-          <div class="achivment-card">
-            <div class="achivment-icon">🚀</div>
-            <h3>Профессиональный рост</h3>
-            <p>
-              Постоянно совершенствую навыки, изучаю новые технологии и
-              инструменты. Активно развиваюсь как fullstack-разработчик.
-            </p>
-          </div>
-          <div class="achivment-card">
-            <div class="achivment-icon">⭐</div>
-            <h3>Достижения в разработке</h3>
-            <p>
-              Создал несколько успешных веб-приложений, которые активно
-              используются пользователями. Получил положительные отзывы от
-              клиентов и коллег.
-            </p>
-          </div>
+    <!-- Фото и описание машины -->
+    <section id="car" class="car-section">
+        <div class="container">
+            <h2 class="section-title">
+                McLaren <span class="section-highlight">MCL39</span>
+            </h2>
+            
+            <div class="car-details">
+                <div class="car-view">
+                    <div class="view-card front-view">
+                        <div class="view-label">Вид спереди</div>
+                        <div class="view-features">
+                            <div class="feature">
+                                <span class="feature-dot"></span>
+                                <span>Активные антикрылья</span>
+                            </div>
+                            <div class="feature">
+                                <span class="feature-dot"></span>
+                                <span>LED-фары с датчиками</span>
+                            </div>
+                            <div class="feature">
+                                <span class="feature-dot"></span>
+                                <span>Карбоновый спойлер</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="view-card side-view active">
+                        <div class="view-label">Вид сбоку</div>
+                        <div class="view-features">
+                            <div class="feature">
+                                <span class="feature-dot"></span>
+                                <span>Монокок из углеволокна</span>
+                            </div>
+                            <div class="feature">
+                                <span class="feature-dot"></span>
+                                <span>Система DRS нового поколения</span>
+                            </div>
+                            <div class="feature">
+                                <span class="feature-dot"></span>
+                                <span>18-дюймовые шины Pirelli</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="view-card rear-view">
+                        <div class="view-label">Вид сзади</div>
+                        <div class="view-features">
+                            <div class="feature">
+                                <span class="feature-dot"></span>
+                                <span>Двойной диффузор</span>
+                            </div>
+                            <div class="feature">
+                                <span class="feature-dot"></span>
+                                <span>Карбон-керамические тормоза</span>
+                            </div>
+                            <div class="feature">
+                                <span class="feature-dot"></span>
+                                <span>Выхлопная система titanium</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="car-specs-preview">
+                    <h3>Ключевые особенности</h3>
+                    <div class="specs-list">
+                        <div class="spec-item">
+                            <div class="spec-icon">⚙️</div>
+                            <div>
+                                <div class="spec-name">Двигатель</div>
+                                <div class="spec-value">McLaren-Mercedes V6 Hybrid</div>
+                            </div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-icon">🏗️</div>
+                            <div>
+                                <div class="spec-name">Шасси</div>
+                                <div class="spec-value">Карбоновый монокок McLaren</div>
+                            </div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-icon">🌀</div>
+                            <div>
+                                <div class="spec-name">Аэродинамика</div>
+                                <div class="spec-value">Активная с ИИ-управлением</div>
+                            </div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-icon">⚡</div>
+                            <div>
+                                <div class="spec-name">ERS</div>
+                                <div class="spec-value">MGU-K, MGU-H, ES</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-      </section>
+    </section>
 
-      <section id="contact">
-        <h1>Свяжитесь со мной</h1>
-        <p class="contact-description">
-          Есть проект, который хотите реализовать? Или просто хотите обсудить
-          возможности сотрудничества? Заполните форму ниже, и я обязательно с
-          вами свяжусь!
-        </p>
-        <form>
-          <label for="name">Ваше имя</label>
-          <input
-            id="name"
-            class="input"
-            name="name"
-            type="text"
-            placeholder="Введите ваше имя"
-          />
-
-          <label for="age">Ваш возраст</label>
-          <input
-            id="age"
-            name="age"
-            type="number"
-            placeholder="Введите ваш возраст"
-          />
-
-          <label for="email">Ваш e-mail</label>
-          <input
-            id="email"
-            name="email"
-            type="email"
-            placeholder="example@mail.ru"
-          />
-
-          <label for="message">Ваше сообщение</label>
-          <textarea
-            id="message"
-            name="message"
-            placeholder="Опишите ваш проект или задайте вопрос..."
-          ></textarea>
-        </form>
-        <button id="button" class="form-btn" onclick="sendForm()">
-          Отправить сообщение
-        </button>
-      </section>
-    </main>
-    <footer>
-      <div class="footer-content">
-        <div class="footer-links">
-          <a href="tel:+79165555555">📞 +7 (916) 555-55-55</a>
-          <a href="mailto:example@bk.ru">✉️ example@bk.ru</a>
+    <!-- Детальные технические характеристики -->
+    <section id="specs" class="specs-section">
+        <div class="container">
+            <h2 class="section-title">
+                Технические <span class="section-highlight">характеристики</span>
+            </h2>
+            
+            <div class="specs-details">
+                <div class="specs-category">
+                    <h3><span class="category-icon"></span> Двигатель и трансмиссия</h3>
+                    <div class="specs-grid">
+                        <div class="spec-detail">
+                            <div class="detail-label">Тип двигателя</div>
+                            <div class="detail-value">McLaren-Mercedes V6 Turbo Hybrid</div>
+                        </div>
+                        <div class="spec-detail">
+                            <div class="detail-label">Объем</div>
+                            <div class="detail-value">1.6 литра (V6)</div>
+                        </div>
+                        <div class="spec-detail">
+                            <div class="detail-label">Обороты</div>
+                            <div class="detail-value">15,000 об/мин</div>
+                        </div>
+                        <div class="spec-detail">
+                            <div class="detail-label">Мощность ДВС</div>
+                            <div class="detail-value">~800 л.с.</div>
+                        </div>
+                        <div class="spec-detail">
+                            <div class="detail-label">Мощность ERS</div>
+                            <div class="detail-value">~250 л.с.</div>
+                        </div>
+                        <div class="spec-detail">
+                            <div class="detail-label">Общая мощность</div>
+                            <div class="detail-value">1,050+ л.с.</div>
+                        </div>
+                        <div class="spec-detail">
+                            <div class="detail-label">Коробка передач</div>
+                            <div class="detail-value">8-ступенчатая полуавтоматическая</div>
+                        </div>
+                        <div class="spec-detail">
+                            <div class="detail-label">Привод</div>
+                            <div class="detail-value">Задний</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="specs-category">
+                    <h3><span class="category-icon"></span> Размеры и вес</h3>
+                    <div class="specs-grid">
+                        <div class="spec-detail">
+                            <div class="detail-label">Длина</div>
+                            <div class="detail-value">5,400 мм</div>
+                        </div>
+                        <div class="spec-detail">
+                            <div class="detail-label">Ширина</div>
+                            <div class="detail-value">2,000 мм</div>
+                        </div>
+                        <div class="spec-detail">
+                            <div class="detail-label">Высота</div>
+                            <div class="detail-value">950 мм</div>
+                        </div>
+                        <div class="spec-detail">
+                            <div class="detail-label">Колесная база</div>
+                            <div class="detail-value">3,600 мм</div>
+                        </div>
+                        <div class="spec-detail">
+                            <div class="detail-label">Вес (без пилота)</div>
+                            <div class="detail-value">740 кг</div>
+                        </div>
+                        <div class="spec-detail">
+                            <div class="detail-label">Вес (с пилотом)</div>
+                            <div class="detail-value">798 кг</div>
+                        </div>
+                        <div class="spec-detail">
+                            <div class="detail-label">Распределение веса</div>
+                            <div class="detail-value">46% перед / 54% зад</div>
+                        </div>
+                        <div class="spec-detail">
+                            <div class="detail-label">Топливный бак</div>
+                            <div class="detail-value">110 кг</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="specs-category">
+                    <h3><span class="category-icon"></span> Динамика</h3>
+                    <div class="specs-grid">
+                        <div class="spec-detail">
+                            <div class="detail-label">0-100 км/ч</div>
+                            <div class="detail-value">1.8 секунды</div>
+                        </div>
+                        <div class="spec-detail">
+                            <div class="detail-label">0-200 км/ч</div>
+                            <div class="detail-value">3.6 секунды</div>
+                        </div>
+                        <div class="spec-detail">
+                            <div class="detail-label">0-300 км/ч</div>
+                            <div class="detail-value">8.2 секунды</div>
+                        </div>
+                        <div class="spec-detail">
+                            <div class="detail-label">Макс. скорость</div>
+                            <div class="detail-value">386 км/ч</div>
+                        </div>
+                        <div class="spec-detail">
+                            <div class="detail-label">Торможение 100-0 км/ч</div>
+                            <div class="detail-value">17 метров</div>
+                        </div>
+                        <div class="spec-detail">
+                            <div class="detail-label">Прижимная сила</div>
+                            <div class="detail-value">500 кг при 250 км/ч</div>
+                        </div>
+                        <div class="spec-detail">
+                            <div class="detail-label">Пиковое поперечное ускорение</div>
+                            <div class="detail-value">6.5 G</div>
+                        </div>
+                        <div class="spec-detail">
+                            <div class="detail-label">Эффективность топлива</div>
+                            <div class="detail-value">~2.5 км/кг</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="specs-category">
+                    <h3><span class="category-icon"></span> Шасси и подвеска</h3>
+                    <div class="specs-grid">
+                        <div class="spec-detail">
+                            <div class="detail-label">Материал шасси</div>
+                            <div class="detail-value">Углепластик с алюминиевыми сотрами</div>
+                        </div>
+                        <div class="spec-detail">
+                            <div class="detail-label">Тип подвески</div>
+                            <div class="detail-value">Независимая, толкатели</div>
+                        </div>
+                        <div class="spec-detail">
+                            <div class="detail-label">Амортизаторы</div>
+                            <div class="detail-value">Гидравлические с электронным управлением</div>
+                        </div>
+                        <div class="spec-detail">
+                            <div class="detail-label">Стабилизаторы</div>
+                            <div class="detail-value">Активные электронные</div>
+                        </div>
+                        <div class="spec-detail">
+                            <div class="detail-label">Тормоза</div>
+                            <div class="detail-value">Карбон-керамические, 6-поршневые</div>
+                        </div>
+                        <div class="spec-detail">
+                            <div class="detail-label">Диски</div>
+                            <div class="detail-value">Магниевые, 18 дюймов</div>
+                        </div>
+                        <div class="spec-detail">
+                            <div class="detail-label">Шины</div>
+                            <div class="detail-value">Pirelli P Zero (различные составы)</div>
+                        </div>
+                        <div class="spec-detail">
+                            <div class="detail-label">Рулевое управление</div>
+                            <div class="detail-value">Электроусилитель с регулировкой</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-        <p class="footer-text">© 2024 Родион. Все права защищены.</p>
-        <div class="social-links">
-          <span>Следите за мной:</span>
-          <a href="#" class="social-link">GitHub</a>
-          <a href="#" class="social-link">LinkedIn</a>
-          <a href="#" class="social-link">Telegram</a>
+    </section>
+
+    <!-- Технологии -->
+    <section id="tech" class="tech-section">
+        <div class="container">
+            <h2 class="section-title">
+                Инновационные <span class="section-highlight">технологии</span>
+            </h2>
+            
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <div class="tech-icon">🤖</div>
+                    <h3>ИИ-аэродинамика</h3>
+                    <p>Активные элементы, адаптирующиеся в реальном времени к условиям трассы</p>
+                    <ul class="tech-list">
+                        <li>Активные антикрылья</li>
+                        <li>Динамический диффузор</li>
+                        <li>Управляемые брызговики</li>
+                    </ul>
+                </div>
+                
+                <div class="tech-card">
+                    <div class="tech-icon">⚡</div>
+                    <h3>Гибридная система ERS</h3>
+                    <p>Рекуперация энергии с КПД 50%</p>
+                    <ul class="tech-list">
+                        <li>MGU-K: 160 кВт</li>
+                        <li>MGU-H: бесступенчатая</li>
+                        <li>Батарея: 4 МДж/круг</li>
+                    </ul>
+                </div>
+                
+                <div class="tech-card">
+                    <div class="tech-icon">🔬</div>
+                    <h3>Материалы нового поколения</h3>
+                    <p>Карбон с нанотрубками и памятью формы</p>
+                    <ul class="tech-list">
+                        <li>Прочность: в 5 раз выше стали</li>
+                        <li>Вес: на 40% легче алюминия</li>
+                        <li>Термостойкость: до 1500°C</li>
+                    </ul>
+                </div>
+                
+                <div class="tech-card">
+                    <div class="tech-icon">📡</div>
+                    <h3>Телеметрия в реальном времени</h3>
+                    <p>500+ датчиков передают 2 ТБ данных за гонку</p>
+                    <ul class="tech-list">
+                        <li>Анализ износа шин</li>
+                        <li>Прогноз погоды</li>
+                        <li>Стратегия пит-стопов</li>
+                    </ul>
+                </div>
+            </div>
         </div>
-      </div>
+    </section>
+
+    <!-- Контактная форма для запроса информации -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">
+                Запрос <span class="section-highlight">технической информации</span>
+            </h2>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Технические данные McLaren F1</h3>
+                    <div class="info-list">
+                        <div class="info-item">
+                            <div class="info-label">Код проекта:</div>
+                            <div class="info-value">MCL39-2025-R2</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-label">Разработка:</div>
+                            <div class="info-value">McLaren Technology Centre</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-label">Первый тест:</div>
+                            <div class="info-value">15 февраля 2025</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-label">Статус:</div>
+                            <div class="info-value">В активной разработке</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <form id="techForm" class="contact-form">
+                    <h3>Запрос детальной информации</h3>
+                    
+                    <div class="form-group">
+                        <label for="name">Ваше имя *</label>
+                        <input type="text" id="name" name="name" required placeholder="Иванов Иван">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required placeholder="example@mail.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="interest">Интересующая информация</label>
+                        <select id="interest" name="interest">
+                            <option value="">Выберите раздел</option>
+                            <option value="engine">Двигатель и трансмиссия</option>
+                            <option value="aero">Аэродинамика</option>
+                            <option value="materials">Материалы</option>
+                            <option value="electronics">Электроника</option>
+                            <option value="all">Полная техническая документация</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="purpose">Цель запроса</label>
+                        <textarea id="purpose" name="purpose" rows="3" placeholder="Для исследования/учебы/коллекции..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Отправить запрос</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-icon">MCL</div>
+                    <div class="footer-title">McLaren F1</div>
+                    <div class="footer-subtitle">Технические характеристики</div>
+                </div>
+                
+                <div class="footer-specs">
+                    <h4>Основные параметры</h4>
+                    <div class="footer-spec">
+                        <span>Мощность:</span>
+                        <span>1,050+ л.с.</span>
+                    </div>
+                    <div class="footer-spec">
+                        <span>Вес:</span>
+                        <span>798 кг</span>
+                    </div>
+                    <div class="footer-spec">
+                        <span>Скорость:</span>
+                        <span>386 км/ч</span>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Разделы</h4>
+                    <a href="#main">Главная</a>
+                    <a href="#car">Автомобиль</a>
+                    <a href="#specs">Характеристики</a>
+                    <a href="#tech">Технологии</a>
+                    <a href="#contact">Контакты</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2025 McLaren Racing. Техническая информация.</p>
+                <p class="disclaimer">Все характеристики указаны для болида Формулы 1 McLaren MCL39</p>
+            </div>
+        </div>
     </footer>
-  </body>
 
-  <script src="main.js"></script>
+    <script src="script.js"></script>
+</body>
 </html>
